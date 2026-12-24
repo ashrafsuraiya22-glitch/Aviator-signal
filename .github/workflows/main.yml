@@ -22,7 +22,7 @@ jobs:
           gradle-version: '8.7'
 
       - name: Extract source
-        run: unzip -q parent_guard_source.zip -d source
+        run: unzip -q parent_guard_android-1.zip -d source
 
       - name: Build APK
         run: gradle -p source/parent_guard/android assembleDebug
